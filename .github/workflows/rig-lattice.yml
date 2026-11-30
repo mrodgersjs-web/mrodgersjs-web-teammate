@@ -12,8 +12,8 @@ jobs:
   mcp2-only:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Enforce strict MCP 2 (2026-07-28) protocol only
@@ -69,10 +69,10 @@ jobs:
     if: ${{ vars.RIG_LATTICE_ENABLED == 'true' }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Score repository against RIG lattice floor
